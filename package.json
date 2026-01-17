@@ -30,10 +30,10 @@
   "devDependencies": {
     "chai": "^4.3.6",
     "cross-env": "^5.2.1",
-    "eslint": "^4.19.1",
-    "eslint-plugin-no-unsanitized": "^2.0.2",
+    "eslint": "^9.39.2",
+    "eslint-plugin-no-unsanitized": "^4.1.4",
     "fs-extra": "^8.1.0",
-    "mocha": "^5.2.0",
+    "mocha": "^11.7.5",
     "nyc": "^15.1.0",
     "psl": "^1.8.0",
     "sinon": "^7.5.0",
@@ -42,7 +42,7 @@
     "webextensions-jsdom": "^1.4.1"
   },
   "dependencies": {
-    "web-ext": "^6.7.0"
+    "web-ext": "^9.2.0"
   },
   "volta": {
     "node": "16.14.1",
